@@ -1,0 +1,206 @@
+{
+    "site": {
+        "name": "Van de Pol Kipspecialiteiten BV",
+        "tagline": "Uw dagelijkse leverancier van verse kipproducten",
+        "logo": "assets/img/logo.svg",
+        "hero_image": ""
+    },
+    "over_ons": {
+        "title": "Van de Pol Kipspecialiteiten",
+        "text": "Van de Pol Kipspecialiteiten staat voor ruim 40 jaar kipervaring! Wij verwerken onze kip ambachtelijk en volgens de nieuwste HACCP-normen.\n\nWij leveren dagelijks aan slagers, marktpoeliers, de groothandel en consumenten. Met ons moderne distributiesysteem en eigen koelwagens komt uw bestelling altijd vers aan. Op verzoek leveren wij onze kip ook halal."
+    },
+    "producten": {
+        "title": "Producten",
+        "intro": "Bij Van de Pol Kipspecialiteiten kunt u terecht voor de volgende producten:",
+        "items": [
+            "Kipfilet",
+            "Kuikens",
+            "Bouten",
+            "Bouten m/rug",
+            "Bouten z/rug",
+            "Drumsticks",
+            "Vleugels",
+            "Vleugelstukken dik",
+            "Vleugelstukken plat",
+            "Rollades",
+            "Soepkippen"
+        ]
+    },
+    "winkel": {
+        "title": "De winkel",
+        "subtitle": "Kakelvers",
+        "text": "In onze winkel aan de Brink 40 te Nijkerk kunt u 6 dagen per week terecht voor de heerlijkste dagverse kipproducten. In onze winkel kunt u een keuze maken uit diverse dagverse kipproducten, waaronder kipgehakt en kipshoarma.",
+        "openingstijden": [
+            {
+                "dag": "Maandag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Dinsdag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Woensdag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Donderdag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Vrijdag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Zaterdag",
+                "tijd": "Geopend"
+            },
+            {
+                "dag": "Zondag",
+                "tijd": "Gesloten"
+            }
+        ]
+    },
+    "prijzen": {
+        "title": "Onze kipproducten",
+        "note": "Alle prijzen zijn inclusief btw. Prijswijzigingen voorbehouden.",
+        "items": [
+            {
+                "naam": "Borrelhap",
+                "prijs": "5.25",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Borrelhap gekruid",
+                "prijs": "5.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Carbo's",
+                "prijs": "5.75",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Dijenfilet",
+                "prijs": "8.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Dijenpoulet",
+                "prijs": "11.00",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Drumsticks",
+                "prijs": "5.25",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Eieren",
+                "prijs": "3.50",
+                "eenheid": "per doos"
+            },
+            {
+                "naam": "Gerookte filet",
+                "prijs": "2.10",
+                "eenheid": "per ons"
+            },
+            {
+                "naam": "Grillkuiken",
+                "prijs": "5.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kalkoenfilet",
+                "prijs": "12.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kip lekkerrr worst",
+                "prijs": "4.25",
+                "eenheid": "per stuk"
+            },
+            {
+                "naam": "Kipfilet",
+                "prijs": "9.00",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kipgehakt",
+                "prijs": "9.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kipsaté los",
+                "prijs": "13.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kiphaasjes",
+                "prijs": "9.00",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kipsaté",
+                "prijs": "14.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kipshoarma",
+                "prijs": "13.00",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kuikenbouten",
+                "prijs": "4.25",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Kuikenlever",
+                "prijs": "5.25",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Loempia",
+                "prijs": "2.75",
+                "eenheid": "per stuk"
+            },
+            {
+                "naam": "Platte sticks",
+                "prijs": "5.25",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Platte sticks gekruid",
+                "prijs": "5.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Rollade",
+                "prijs": "11.50",
+                "eenheid": "per kg"
+            },
+            {
+                "naam": "Soepkip",
+                "prijs": "5.50",
+                "eenheid": "per kg"
+            }
+        ]
+    },
+    "actie": {
+        "actief": true,
+        "title": "Weekendactie",
+        "text": "Kijk op onze social media kanalen voor de actie van dit weekend!",
+        "image": ""
+    },
+    "contact": {
+        "adres": "Brink 40",
+        "postcode_plaats": "3861 VB Nijkerk",
+        "telefoon": "033 245 3196",
+        "email": "info@vandepolkip.nl",
+        "facebook": "https://www.facebook.com/vandepolkip/",
+        "klant_login": "https://gnap.ziber.eu/",
+        "maps_embed": "https://maps.google.com/maps?q=Van%20de%20Pol%20Kipspecialiteiten%20BV&t=m&z=15&output=embed&iwloc=near",
+        "maps_route": "https://www.google.nl/maps/place/Van+de+Pol+Kipspecialiteiten+BV/@52.2235588,5.4781196,17z"
+    }
+}

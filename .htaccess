@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "\.(json|md|tmp)$">
+  Require all denied
+</FilesMatch>

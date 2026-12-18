@@ -1,0 +1,6 @@
+data/admin.json
+data/login_attempts.json
+data/*.tmp
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
