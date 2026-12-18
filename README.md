@@ -33,8 +33,9 @@ php -S localhost:8080
 en open http://localhost:8080 en http://localhost:8080/admin
 
 ## Bestanden
-- `index.php` – de website (één pagina met Over ons, Producten, De winkel/prijzen, Actie, Contact)
+- `index.php` – homepage
+- `over-ons/`, `producten/`, `de-winkel/` (openingstijden + prijslijst), `actie/`, `contact/` – losse pagina's
+- `inc/layout.php` – gedeelde kop, menu en voettekst
 - `admin/index.php` – beheeromgeving
 - `data/content.json` – alle teksten en prijzen
 - `uploads/` – geüploade afbeeldingen
-- `producten/` – stuurt het oude adres /producten/ door naar de prijslijst

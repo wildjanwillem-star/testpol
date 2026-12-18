@@ -62,7 +62,7 @@ function base_url(): string
 {
     // Pad naar de map van de site (werkt ook in een submap).
     $dir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME']));
-    $dir = preg_replace('#/(admin|producten)$#', '', $dir);
+    $dir = preg_replace('#/(admin|over-ons|producten|de-winkel|actie|contact)$#', '', $dir);
     return rtrim($dir, '/') . '/';
 }
 
@@ -186,4 +186,9 @@ function handle_upload(string $field): ?string
         throw new RuntimeException('Kon de afbeelding niet opslaan. Controleer de schrijfrechten van de map uploads.');
     }
     return 'uploads/' . $name;
+}
+
+function url(string $path = ''): string
+{
+    return base_url() . ltrim($path, '/');
 }
