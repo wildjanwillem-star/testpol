@@ -13,7 +13,7 @@ $ct = $c['contact'];
 <meta property="og:title" content="<?= e($s['name']) ?>">
 <meta property="og:description" content="<?= e($s['tagline']) ?>">
 <meta property="og:image" content="<?= e(asset($s['logo'])) ?>">
-<link rel="icon" href="<?= e(asset('assets/img/favicon.svg')) ?>">
+<link rel="icon" href="<?= e(asset('assets/img/favicon.png')) ?>">
 <link rel="stylesheet" href="<?= e(asset('assets/css/style.css')) ?>">
 </head>
 <body>
@@ -21,7 +21,7 @@ $ct = $c['contact'];
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#top"><img src="<?= e(asset($s['logo'])) ?>" alt="<?= e($s['name']) ?>"></a>
+    <a class="brand" href="#top"><img src="<?= e(asset($s['logo'])) ?>" alt=""><span><strong>Van de Pol</strong><small>Kipspecialiteiten</small></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu">
       <a href="#over-ons">Over ons</a>
@@ -53,12 +53,15 @@ $ct = $c['contact'];
         <h2><?= e($c['over_ons']['title']) ?></h2>
         <?= paragraphs($c['over_ons']['text']) ?>
       </div>
+      <div>
+      <?php if (!empty($c['over_ons']['image'])): ?><img class="photo" src="<?= e(asset($c['over_ons']['image'])) ?>" alt="" loading="lazy"><?php endif; ?>
       <ul class="usp">
         <li><strong>40+ jaar</strong><span>kipervaring</span></li>
         <li><strong>HACCP</strong><span>ambachtelijk verwerkt</span></li>
         <li><strong>Eigen koelwagens</strong><span>altijd vers geleverd</span></li>
         <li><strong>Halal</strong><span>op verzoek leverbaar</span></li>
       </ul>
+      </div>
     </div>
   </section>
 
@@ -78,7 +81,9 @@ $ct = $c['contact'];
       <p class="eyebrow"><?= e($c['winkel']['title']) ?></p>
       <h2><?= e($c['winkel']['subtitle']) ?></h2>
       <div class="two-col">
-        <div><?= paragraphs($c['winkel']['text']) ?></div>
+        <div><?= paragraphs($c['winkel']['text']) ?>
+          <?php if (!empty($c['winkel']['image'])): ?><img class="photo" src="<?= e(asset($c['winkel']['image'])) ?>" alt="" loading="lazy"><?php endif; ?>
+        </div>
         <div class="card">
           <h3>Openingstijden</h3>
           <table class="hours">

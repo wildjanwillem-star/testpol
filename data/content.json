@@ -2,12 +2,13 @@
     "site": {
         "name": "Van de Pol Kipspecialiteiten BV",
         "tagline": "Uw dagelijkse leverancier van verse kipproducten",
-        "logo": "assets/img/logo.svg",
-        "hero_image": ""
+        "logo": "assets/img/logo.png",
+        "hero_image": "assets/img/hero.jpg"
     },
     "over_ons": {
         "title": "Van de Pol Kipspecialiteiten",
-        "text": "Van de Pol Kipspecialiteiten staat voor ruim 40 jaar kipervaring! Wij verwerken onze kip ambachtelijk en volgens de nieuwste HACCP-normen.\n\nWij leveren dagelijks aan slagers, marktpoeliers, de groothandel en consumenten. Met ons moderne distributiesysteem en eigen koelwagens komt uw bestelling altijd vers aan. Op verzoek leveren wij onze kip ook halal."
+        "text": "Van de Pol Kipspecialiteiten staat voor ruim 40 jaar kipervaring! Wij verwerken onze kip ambachtelijk en volgens de nieuwste HACCP-normen.\n\nWij leveren dagelijks aan slagers, marktpoeliers, de groothandel en consumenten. Met ons moderne distributiesysteem en eigen koelwagens komt uw bestelling altijd vers aan. Op verzoek leveren wij onze kip ook halal.",
+        "image": "assets/img/over-ons.jpg"
     },
     "producten": {
         "title": "Producten",
@@ -59,7 +60,8 @@
                 "dag": "Zondag",
                 "tijd": "Gesloten"
             }
-        ]
+        ],
+        "image": "assets/img/winkel.jpg"
     },
     "prijzen": {
         "title": "Onze kipproducten",

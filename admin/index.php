@@ -149,6 +149,8 @@ if ($loggedIn && $_SERVER['REQUEST_METHOD'] === 'POST') {
             case 'afbeeldingen':
                 if ($img = handle_upload('logo')) $c['site']['logo'] = $img;
                 if ($img = handle_upload('hero')) $c['site']['hero_image'] = $img;
+                if ($img = handle_upload('over_image')) $c['over_ons']['image'] = $img;
+                if ($img = handle_upload('winkel_image')) $c['winkel']['image'] = $img;
                 break;
             case 'account':
                 $u = load_json(USERS_FILE);
@@ -292,6 +294,10 @@ $c = content();
         <label>Nieuw logo uploaden <input type="file" name="logo" accept="image/*"></label>
         <?php if (!empty($c['site']['hero_image'])): ?><p>Huidige grote foto bovenaan:<br><img src="<?= e(asset($c['site']['hero_image'])) ?>" class="preview" alt=""></p><?php else: ?><p>Er staat nog geen foto bovenaan; er wordt nu een rode achtergrond getoond.</p><?php endif; ?>
         <label>Nieuwe foto uploaden <input type="file" name="hero" accept="image/*"></label>
+        <?php foreach (['over_image' => ['over_ons', 'Foto bij "Over ons"'], 'winkel_image' => ['winkel', 'Foto bij "De winkel"']] as $field => [$sec, $label]): ?>
+          <?php if (!empty($c[$sec]['image'])): ?><p><?= e($label) ?>:<br><img src="<?= e(asset($c[$sec]['image'])) ?>" class="preview" alt=""></p><?php endif; ?>
+          <label>Nieuwe <?= e(lcfirst($label)) ?> <input type="file" name="<?= $field ?>" accept="image/*"></label>
+        <?php endforeach; ?>
         <p class="hint">JPG, PNG, WEBP of GIF, maximaal 8 MB.</p>
 
       <?php elseif ($tab === 'account'): ?>
